@@ -1,0 +1,24 @@
+[  457147ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/personal-docente?_rsc=3lb4g:0
+[  457148ms] [ERROR] Failed to fetch RSC payload for http://localhost:3000/personal-docente. Falling back to browser navigation. TypeError: Failed to fetch
+    at y (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:86535)
+    at _ (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:85446)
+    at http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:77002
+    at Object.l [as task] (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:39568)
+    at c.s (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:40273)
+    at c.enqueue (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:39698)
+    at s (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:76965)
+    at i (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:76481)
+    at o (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:164021)
+    at Object.prefetch (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:83495) @ http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:0
+[  458526ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/timeline?_rsc=3lb4g:0
+[  458526ms] [ERROR] Failed to fetch RSC payload for http://localhost:3000/timeline. Falling back to browser navigation. TypeError: Failed to fetch
+    at y (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:86535)
+    at _ (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:85446)
+    at http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:77002
+    at Object.l [as task] (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:39568)
+    at c.s (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:40273)
+    at c.enqueue (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:39698)
+    at s (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:76965)
+    at i (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:76481)
+    at o (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:164021)
+    at Object.prefetch (http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:1:83495) @ http://localhost:3000/_next/static/chunks/8588-c09db1e06fccb4fe.js:0
