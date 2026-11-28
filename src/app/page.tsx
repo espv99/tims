@@ -4,6 +4,7 @@ import Footer from '@/sections/footer/Footer'
 import InfoBanner from '@/sections/landingpage/InfoBanner'
 import OccupationalField from '@/sections/landingpage/occupationalField'
 import ProfessionalProfile from '@/sections/landingpage/professionalProfile'
+import CoordinatorSection from '@/sections/landingpage/CoordinatorSection'
 import Objetivos from '@/sections/landingpage/objetivos'
 import ProyectosVinculacion from '@/sections/landingpage/proyectosVinculacion'
 import ProyectosInvestigacion from '@/sections/landingpage/proyectosInvestigacion'
@@ -79,7 +80,7 @@ export default async function Home() {
             <ProfessionalProfile />
           </Band>
           <Band>
-            <OccupationalField />
+            <CoordinatorSection />
           </Band>
           <Band tone="dark">
             <LearningOutcomes />
