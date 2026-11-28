@@ -1,4 +1,4 @@
-# TIMS — Ingeniería en Tecnologías de la Información
+# Ingeniería en Tecnologías de la Información
 
 Sitio web oficial de la carrera de **Ingeniería en Tecnologías de la Información** de la ESPOCH, Sede Morona Santiago. Incluye un panel de administración CMS para gestionar noticias, eventos, personal docente y usuarios.
 
