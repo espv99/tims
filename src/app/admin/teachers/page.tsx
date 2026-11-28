@@ -272,7 +272,7 @@ export default function AdminTeachers() {
                           <option value="CAREER_COMMISSION_MEMBER">Miembro Comisión Carrera</option>
                           <option value="EVALUATION_COMMISSION_MEMBER">Miembro Comisión Evaluación</option>
                           <option value="PAO_TUTOR">Tutor PAO</option>
-                      </div>
+                      </select>
                       <div className="space-y-1">
                         <Input
                           placeholder="https://..."
