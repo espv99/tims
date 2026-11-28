@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server'
+import { prisma } from '@/lib/prisma'
 import Header from '@/sections/header/Header'
 import Footer from '@/sections/footer/Footer'
 import InfoBanner from '@/sections/landingpage/InfoBanner'
@@ -28,6 +29,12 @@ function Band({ tone = 'light', children }: { tone?: 'light' | 'dark'; children:
 
 export default async function Home() {
   const t = await getTranslations('hero')
+  const coordinators = await prisma.teacher.findMany({
+    where: { role: 'COORDINATOR' },
+    orderBy: { name: 'asc' },
+  })
+
+  const coordinatorName = coordinators[0]?.name ?? 'Ing. Paul Machado'
 
   return (
     <div className="relative w-full font-sans bg-background text-foreground">
@@ -74,7 +81,7 @@ export default async function Home() {
         {/* Main content: alternating light and blueti bands */}
         <div id="informacion" className="flex flex-col">
           <Band>
-            <InfoBanner />
+            <InfoBanner coordinator={coordinatorName} />
           </Band>
           <Band tone="dark">
             <ProfessionalProfile />

@@ -10,7 +10,7 @@ interface InfoBannerProps {
 const InfoBanner: React.FC<InfoBannerProps> = async ({
   approvalInitial = 'RPC-SO-30-No.544-2016',
   approvalUpdated = '650612A01-P-1401',
-  coordinator = 'Ing. Paul Machado',
+  coordinator,
 }) => {
   const t = await getTranslations('infoBanner')
 
