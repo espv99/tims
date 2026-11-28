@@ -79,7 +79,7 @@ export default async function Home() {
             <ProfessionalProfile />
           </Band>
           <Band>
-            <CoordinatorSection />
+            <OccupationalField />
           </Band>
           <Band tone="dark">
             <LearningOutcomes />
