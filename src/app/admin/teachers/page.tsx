@@ -109,6 +109,7 @@ export default function AdminTeachers() {
       specialty: item.specialty || '',
       email: item.email || '',
       photo: item.photo || '',
+      role: item.role || 'COORDINATOR',
     })
   }
 
@@ -195,7 +196,7 @@ export default function AdminTeachers() {
                 <select
                   id="role"
                   value={formData.role}
-                  onChange={(e) => setFormData({ ...formData, role: e.target.value })} 
+                  onChange={(e) => setFormData({ ...formData, role: e.target.value })}
                   className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm"
                 >
                   <option value="COORDINATOR">Coordinador</option>
@@ -265,26 +266,27 @@ export default function AdminTeachers() {
                         />
                         <select
                           value={editData.role}
-                          onChange={(e) => setEditData({ ...editData, role: e.target.value })} 
+                          onChange={(e) => setEditData({ ...editData, role: e.target.value })}
                           className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm"
                         >
                           <option value="COORDINATOR">Coordinador</option>
                           <option value="CAREER_COMMISSION_MEMBER">Miembro Comisión Carrera</option>
                           <option value="EVALUATION_COMMISSION_MEMBER">Miembro Comisión Evaluación</option>
                           <option value="PAO_TUTOR">Tutor PAO</option>
-                      </select>
-                      <div className="space-y-1">
-                        <Input
-                          placeholder="https://..."
-                          value={editData.photo}
-                          onChange={(e) => setEditData({ ...editData, photo: e.target.value })}
-                        />
-                        <SupabaseUpload
-                          value={editData.photo}
-                          onChange={(url) => setEditData({ ...editData, photo: url })}
-                          label={tAdmin('upload.photoLabel')}
-                          maxDimension={800}
-                        />
+                        </select>
+                        <div className="space-y-1">
+                          <Input
+                            placeholder="https://..."
+                            value={editData.photo}
+                            onChange={(e) => setEditData({ ...editData, photo: e.target.value })}
+                          />
+                          <SupabaseUpload
+                            value={editData.photo}
+                            onChange={(url) => setEditData({ ...editData, photo: url })}
+                            label={tAdmin('upload.photoLabel')}
+                            maxDimension={800}
+                          />
+                        </div>
                       </div>
                       <div className="flex gap-2">
                         <Button size="sm" disabled={submitting} onClick={() => handleUpdate(item.id)}>
