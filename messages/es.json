@@ -451,6 +451,15 @@
     "teachers": {
       "title": "Personal docente",
       "description": "Docentes de la carrera de Ingeniería en Tecnologías de la Información, ESPOCH Sede Morona Santiago."
+    },
+    "landingpage": {
+      "coordinatorTitle": "Equipo de Coordinación",
+      "coordinatorLabel": "Coordinador",
+      "fieldRole": "Rol",
+      "roleCoordinator": "Coordinador",
+      "roleCareerCommission": "Miembro Comisión Carrera",
+      "roleEvaluationCommission": "Miembro Comisión Evaluación",
+      "rolePAOTutor": "Tutor PAO"
     }
   }
 }

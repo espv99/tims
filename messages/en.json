@@ -451,6 +451,15 @@
     "teachers": {
       "title": "Faculty",
       "description": "Faculty of the Information Technology Engineering program, ESPOCH Morona Santiago campus."
+    },
+    "landingpage": {
+      "coordinatorTitle": "Coordination Team",
+      "coordinatorLabel": "Coordinator",
+      "fieldRole": "Role",
+      "roleCoordinator": "Coordinator",
+      "roleCareerCommission": "Career Commission Member",
+      "roleEvaluationCommission": "Evaluation Commission Member",
+      "rolePAOTutor": "PAO Tutor"
     }
   }
 }

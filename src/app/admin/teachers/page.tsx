@@ -19,10 +19,11 @@ interface Teacher {
   specialty: string | null
   email: string | null
   photo: string | null
+  role: 'COORDINATOR' | 'CAREER_COMMISSION_MEMBER' | 'EVALUATION_COMMISSION_MEMBER' | 'PAO_TUTOR'
   createdAt: string
 }
 
-const emptyForm = { name: '', title: '', specialty: '', email: '', photo: '' }
+const emptyForm = { name: '', title: '', specialty: '', email: '', photo: '', role: 'COORDINATOR' }
 
 function PageSkeleton() {
   return (
@@ -189,6 +190,20 @@ export default function AdminTeachers() {
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 />
               </div>
+              <div className="col-span-2">
+                <Label>{t('fieldRole')}</Label>
+                <select
+                  id="role"
+                  value={formData.role}
+                  onChange={(e) => setFormData({ ...formData, role: e.target.value })} 
+                  className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm"
+                >
+                  <option value="COORDINATOR">Coordinador</option>
+                  <option value="CAREER_COMMISSION_MEMBER">Miembro Comisión Carrera</option>
+                  <option value="EVALUATION_COMMISSION_MEMBER">Miembro Comisión Evaluación</option>
+                  <option value="PAO_TUTOR">Tutor PAO</option>
+                </select>
+              </div>
             </div>
             <div>
               <Label>{t('fieldPhoto')}</Label>
@@ -248,6 +263,15 @@ export default function AdminTeachers() {
                           value={editData.email}
                           onChange={(e) => setEditData({ ...editData, email: e.target.value })}
                         />
+                        <select
+                          value={editData.role}
+                          onChange={(e) => setEditData({ ...editData, role: e.target.value })} 
+                          className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm"
+                        >
+                          <option value="COORDINATOR">Coordinador</option>
+                          <option value="CAREER_COMMISSION_MEMBER">Miembro Comisión Carrera</option>
+                          <option value="EVALUATION_COMMISSION_MEMBER">Miembro Comisión Evaluación</option>
+                          <option value="PAO_TUTOR">Tutor PAO</option>
                       </div>
                       <div className="space-y-1">
                         <Input

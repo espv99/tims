@@ -49,13 +49,21 @@ model Event {
   updatedAt   DateTime @updatedAt
 }
 
+enum TeacherRole {
+  COORDINATOR
+  CAREER_COMMISSION_MEMBER
+  EVALUATION_COMMISSION_MEMBER
+  PAO_TUTOR
+}
+
 model Teacher {
-  id        String   @id @default(cuid())
+  id        String     @id @default(cuid())
   name      String
   title     String?
   specialty String?
   email     String?
   photo     String?
+  role      TeacherRole  @default(COORDINATOR)
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }
